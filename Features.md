@@ -4,9 +4,9 @@ Features that are or will be included in the graphics engine:
 - [ ] Transparency
 - [ ] Reflections
 - [ ] Refractions
-- Ambient occlussion:
+- [ ] Ambient occlussion:
  - [ ] Screen space ambient occlusion - **SSAO**
 - [ ] Shadows
-- Anti-Aliasing:
+- [ ] Anti-Aliasing:
  - [ ] Multisample anti-aliasing - **MSAA**
 - [ ] Tesselation
