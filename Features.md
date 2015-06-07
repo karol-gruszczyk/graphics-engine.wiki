@@ -1,0 +1,11 @@
+Features that are or will be included in the graphics engine:
+- [ ] Instanced Entity drawing
+- [ ] Animations
+- [ ] Transparency
+- [ ] Reflections
+- [ ] Refractions
+- [ ] Ambient occlussion
+- [ ] Shadows
+- [ ] Anti-Aliasing
+ - [ ] Multisample anti-aliasing (**MSAA**)
+- [ ] Tesselation
