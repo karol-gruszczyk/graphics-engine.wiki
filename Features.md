@@ -1,12 +1,12 @@
-Features that are or will be included in the graphics engine:
-- [ ] Instanced Entity drawing
-- [ ] Animations
-- [ ] Transparency
-- [ ] Reflections
-- [ ] Refractions
-- [ ] Ambient occlussion:
- - [ ] Screen space ambient occlusion - **SSAO**
-- [ ] Shadows
-- [ ] Anti-Aliasing:
- - [ ] Multisample anti-aliasing - **MSAA**
-- [ ] Tesselation
+### Features that are or will be included in the graphics engine:
+- [ ] **Instanced entity drawing**
+- [ ] **Animations**
+- [ ] **Transparency**
+- [ ] **Reflections**
+- [ ] **Refractions**
+- [ ] **Ambient occlussion:**
+ - [ ] **Screen space ambient occlusion - SSAO**
+- [ ] **Shadows**
+- [ ] **Anti-Aliasing:**
+ - [ ] **Multisample anti-aliasing - *SAA**
+- [ ] **Tesselation**
