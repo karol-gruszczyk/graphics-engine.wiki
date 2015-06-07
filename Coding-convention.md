@@ -6,7 +6,7 @@
 
 ### Don't:
 * indent namespaces
-* non-standard C++
+* use non-standard C++
 
 ### Don't use:
 Don't use                                     | instead use
