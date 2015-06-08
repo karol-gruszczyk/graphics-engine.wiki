@@ -1,4 +1,7 @@
 ### Features that are or will be included in the graphics engine:
+- [ ] **Renderers:**
+ - [ ] **Forward renderer**
+ - [ ] ** Deferred renderer**
 - [ ] **Instanced entity drawing**
 - [ ] **Animations**
 - [ ] **Transparency**
@@ -10,4 +13,5 @@
  - [ ] **Shadow mapping**
 - [ ] **Anti-Aliasing:**
  - [ ] **Multisample anti-aliasing - MSAA**
+ - [ ] **Fast approximate anti-aliasing - FXAA**
 - [ ] **Tesselation**
