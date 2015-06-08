@@ -10,6 +10,7 @@
  - [ ] **Screen space ambient occlusion - SSAO**
 - [ ] **Shadows:**
  - [ ] **Shadow mapping**
+ - [ ] **Stencil shadow volume**
 - [ ] **Bloom**
 - [ ] **Anti-Aliasing:**
  - [ ] **Multisample anti-aliasing - MSAA**
