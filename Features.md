@@ -6,7 +6,8 @@
 - [ ] **Refractions**
 - [ ] **Ambient occlussion:**
  - [ ] **Screen space ambient occlusion - SSAO**
-- [ ] **Shadows**
+- [ ] **Shadows:**
+ - [ ] Shadow mapping
 - [ ] **Anti-Aliasing:**
  - [ ] **Multisample anti-aliasing - MSAA**
 - [ ] **Tesselation**
