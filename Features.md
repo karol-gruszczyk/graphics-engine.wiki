@@ -11,6 +11,7 @@
  - [ ] **Screen space ambient occlusion - SSAO**
 - [ ] **Shadows:**
  - [ ] **Shadow mapping**
+- [ ] **Bloom**
 - [ ] **Anti-Aliasing:**
  - [ ] **Multisample anti-aliasing - MSAA**
  - [ ] **Fast approximate anti-aliasing - FXAA**
