@@ -2,7 +2,6 @@
 - [ ] **Renderers:**
  - [ ] **Forward renderer**
  - [ ] **Deferred renderer**
-- [ ] **Instanced entity drawing**
 - [ ] **Animations**
 - [ ] **Transparency**
 - [ ] **Reflections**
