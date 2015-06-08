@@ -16,3 +16,4 @@
  - [ ] **Multisample anti-aliasing - MSAA**
  - [ ] **Fast approximate anti-aliasing - FXAA**
 - [ ] **Tesselation**
+- [ ] **Depth od field**
