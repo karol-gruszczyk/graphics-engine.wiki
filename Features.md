@@ -8,5 +8,5 @@
  - [ ] **Screen space ambient occlusion - SSAO**
 - [ ] **Shadows**
 - [ ] **Anti-Aliasing:**
- - [ ] **Multisample anti-aliasing - *SAA**
+ - [ ] **Multisample anti-aliasing - MSAA**
 - [ ] **Tesselation**
