@@ -7,7 +7,7 @@
 - [ ] **Ambient occlussion:**
  - [ ] **Screen space ambient occlusion - SSAO**
 - [ ] **Shadows:**
- - [ ] Shadow mapping
+ - [ ] **Shadow mapping**
 - [ ] **Anti-Aliasing:**
  - [ ] **Multisample anti-aliasing - MSAA**
 - [ ] **Tesselation**
