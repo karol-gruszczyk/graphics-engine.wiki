@@ -7,13 +7,13 @@
 - [ ] **Reflections**
 - [ ] **Refractions**
 - [ ] **Ambient occlussion:**
- - [ ] **Screen space ambient occlusion - SSAO**
+ - [ ] **SSAO(Screen space ambient occlusion)**
 - [ ] **Shadows:**
  - [ ] **Shadow mapping**
  - [ ] **Stencil shadow volume**
 - [ ] **Bloom**
 - [ ] **Anti-Aliasing:**
- - [ ] **Multisample anti-aliasing - MSAA**
- - [ ] **Fast approximate anti-aliasing - FXAA**
+ - [ ] **MSAA(Multisample anti-aliasing)**
+ - [ ] **FXAA(Fast approximate anti-aliasing)**
 - [ ] **Tesselation**
 - [ ] **Depth od field**
