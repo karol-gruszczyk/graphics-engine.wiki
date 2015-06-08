@@ -1,7 +1,7 @@
 ### Features that are or will be included in the graphics engine:
 - [ ] **Renderers:**
  - [ ] **Forward renderer**
- - [ ] ** Deferred renderer**
+ - [ ] **Deferred renderer**
 - [ ] **Instanced entity drawing**
 - [ ] **Animations**
 - [ ] **Transparency**
