@@ -2,7 +2,7 @@
 - [ ] **Renderers:**
  - [ ] **Forward renderer**
  - [ ] **Deferred renderer**
-- [ ] **Ray tracing**
+ - [ ] **Ray tracing renderer**
 - [ ] **Animations**
 - [ ] **Transparency**
 - [ ] **Reflections**
@@ -16,5 +16,6 @@
 - [ ] **Anti-Aliasing:**
  - [ ] **MSAA(Multisample anti-aliasing)**
  - [ ] **FXAA(Fast approximate anti-aliasing)**
+ - [ ] **TXAA(Temporal anti-aliasing)**
 - [ ] **Tesselation**
 - [ ] **Depth od field**
