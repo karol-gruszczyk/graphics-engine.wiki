@@ -9,10 +9,12 @@
 - [ ] **Refractions**
 - [ ] **Ambient occlussion:**
  - [ ] **SSAO(Screen space ambient occlusion)**
+ - [ ] **HBAO(Horizon based ambient occlusion)**
 - [ ] **Shadows:**
  - [ ] **Shadow mapping**
  - [ ] **Stencil shadow volume**
 - [ ] **Bloom**
+- [ ] **HDR(High dynamic range rendering)**
 - [ ] **Anti-Aliasing:**
  - [ ] **MSAA(Multisample anti-aliasing)**
  - [ ] **FXAA(Fast approximate anti-aliasing)**
@@ -20,3 +22,7 @@
 - [ ] **Tesselation**
 - [ ] **Depth od field**
 - [ ] **Field of view**
+- [ ] **Texture filtering:**
+ - [ ] **Bilinear filtering**
+ - [ ] **Trilinear filtering**
+ - [ ] **AF(Anisotropic filtering)**
