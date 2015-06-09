@@ -2,6 +2,7 @@
 - [ ] **Renderers:**
  - [ ] **Forward renderer**
  - [ ] **Deferred renderer**
+- [ ] **Ray tracing**
 - [ ] **Animations**
 - [ ] **Transparency**
 - [ ] **Reflections**
