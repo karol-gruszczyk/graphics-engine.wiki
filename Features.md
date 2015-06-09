@@ -19,3 +19,4 @@
  - [ ] **TXAA(Temporal anti-aliasing)**
 - [ ] **Tesselation**
 - [ ] **Depth od field**
+- [ ] **Field of view**
