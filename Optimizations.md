@@ -1,5 +1,6 @@
 - [ ] **Instanced entity drawing**
 - [ ] **Mesh simplification**
+- [ ] **Hidden surface removal**
 - [ ] **Chaching:**
  - [ ] **Shaders**
  - [ ] **Meshes**
