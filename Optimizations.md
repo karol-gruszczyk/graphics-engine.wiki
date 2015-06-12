@@ -1,4 +1,5 @@
 - [ ] **Instanced entity drawing**
+- [ ] **Mesh simplification**
 - [ ] **Chaching:**
  - [ ] **Shaders**
  - [ ] **Meshes**
