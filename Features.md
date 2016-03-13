@@ -1,6 +1,6 @@
 ### Features that are or will be included in the graphics engine:
-- [ ] **Renderers:**
- - [ ] **Forward renderer**
+- [x] **Renderers:**
+ - [x] **Forward renderer**
  - [ ] **Deferred renderer**
  - [ ] **Ray tracing renderer**
 - [ ] **Animations**
@@ -21,8 +21,8 @@
  - [ ] **TXAA(Temporal anti-aliasing)**
 - [ ] **Tesselation**
 - [ ] **Depth od field**
-- [ ] **Field of view**
-- [ ] **Texture filtering:**
- - [ ] **Bilinear filtering**
+- [x] **Field of view**
+- [x] **Texture filtering:**
+ - [x] **Bilinear filtering**
  - [ ] **Trilinear filtering**
- - [ ] **AF(Anisotropic filtering)**
+ - [x] **AF(Anisotropic filtering)**
