@@ -2,7 +2,6 @@
 - [x] **Renderers:**
  - [x] **Forward renderer**
  - [ ] **Deferred renderer**
- - [ ] **Ray tracing renderer**
 - [ ] **Animations**
 - [ ] **Transparency**
 - [ ] **Reflections**
@@ -16,7 +15,6 @@
 - [ ] **Bloom**
 - [ ] **HDR(High dynamic range rendering)**
 - [ ] **Anti-Aliasing:**
- - [ ] **MSAA(Multisample anti-aliasing)**
  - [ ] **FXAA(Fast approximate anti-aliasing)**
  - [ ] **TXAA(Temporal anti-aliasing)**
 - [ ] **Tesselation**
