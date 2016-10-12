@@ -2,6 +2,8 @@
 - [x] **Renderers:**
  - [x] **Forward renderer**
  - [ ] **Deferred renderer**
+- [x] **Normal mapping**
+- [x] **Parallax Occlusion mapping**
 - [ ] **Animations**
 - [ ] **Transparency**
 - [ ] **Reflections**
@@ -12,6 +14,7 @@
 - [ ] **Shadows:**
  - [ ] **Shadow mapping**
  - [ ] **Stencil shadow volume**
+- [ ] ** Gamma correction**
 - [ ] **Bloom**
 - [ ] **HDR(High dynamic range rendering)**
 - [ ] **Anti-Aliasing:**
@@ -22,5 +25,5 @@
 - [x] **Field of view**
 - [x] **Texture filtering:**
  - [x] **Bilinear filtering**
- - [ ] **Trilinear filtering**
+ - [x] **Trilinear filtering**
  - [x] **AF(Anisotropic filtering)**
