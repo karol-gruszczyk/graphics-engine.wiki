@@ -17,8 +17,8 @@
 - [ ] **Gamma correction**
 - [ ] **Bloom**
 - [ ] **HDR(High dynamic range rendering)**
-- [ ] **Anti-Aliasing:**
- - [ ] **FXAA(Fast approximate anti-aliasing)**
+- [x] **Anti-Aliasing:**
+ - [x] **FXAA(Fast approximate anti-aliasing)**
  - [ ] **TXAA(Temporal anti-aliasing)**
 - [ ] **Tesselation**
 - [ ] **Depth od field**
