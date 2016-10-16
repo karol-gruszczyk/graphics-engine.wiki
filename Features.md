@@ -14,9 +14,9 @@
 - [ ] **Shadows:**
  - [ ] **Shadow mapping**
  - [ ] **Stencil shadow volume**
-- [ ] **Gamma correction**
+- [x] **Gamma correction**
 - [ ] **Bloom**
-- [ ] **HDR(High dynamic range rendering)**
+- [x] **HDR(High dynamic range rendering)**
 - [x] **Anti-Aliasing:**
  - [x] **FXAA(Fast approximate anti-aliasing)**
  - [ ] **TXAA(Temporal anti-aliasing)**
