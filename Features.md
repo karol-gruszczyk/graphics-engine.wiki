@@ -1,7 +1,7 @@
 ### Features that are or will be included in the graphics engine:
 - [x] **Renderers:**
  - [x] **Forward renderer**
- - [ ] **Deferred renderer**
+ - [x] **Deferred renderer**
 - [x] **Normal mapping**
 - [x] **Parallax Occlusion mapping**
 - [ ] **Animations**
