@@ -8,14 +8,14 @@
 - [ ] **Transparency**
 - [ ] **Reflections**
 - [ ] **Refractions**
-- [ ] **Ambient occlussion:**
- - [ ] **SSAO(Screen space ambient occlusion)**
+- [x] **Ambient occlussion:**
+ - [x] **SSAO(Screen space ambient occlusion)**
  - [ ] **HBAO(Horizon based ambient occlusion)**
 - [ ] **Shadows:**
  - [ ] **Shadow mapping**
  - [ ] **Stencil shadow volume**
 - [x] **Gamma correction**
-- [ ] **Bloom**
+- [x] **Bloom**
 - [x] **HDR(High dynamic range rendering)**
 - [x] **Anti-Aliasing:**
  - [x] **FXAA(Fast approximate anti-aliasing)**
